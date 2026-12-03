@@ -47,10 +47,10 @@
     
     <ItemGroup>
       <PackageReference Include="Soenneker.DNSimple.Contacts" Version="11.0.330" />
-      <PackageReference Include="Soenneker.DNSimple.Delegation" Version="11.0.686" />
-      <PackageReference Include="Soenneker.DNSimple.Domains" Version="11.0.673" />
+      <PackageReference Include="Soenneker.DNSimple.Delegation" Version="11.0.687" />
+      <PackageReference Include="Soenneker.DNSimple.Domains" Version="11.0.674" />
       <PackageReference Include="Soenneker.DNSimple.Identity" Version="11.0.673" />
-      <PackageReference Include="Soenneker.DNSimple.Registrar" Version="11.0.763" />
+      <PackageReference Include="Soenneker.DNSimple.Registrar" Version="11.0.764" />
     </ItemGroup>
 
 </Project>
