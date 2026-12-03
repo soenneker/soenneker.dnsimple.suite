@@ -46,11 +46,11 @@
     </ItemGroup>
     
     <ItemGroup>
-      <PackageReference Include="Soenneker.DNSimple.Contacts" Version="11.0.328" />
-      <PackageReference Include="Soenneker.DNSimple.Delegation" Version="11.0.684" />
-      <PackageReference Include="Soenneker.DNSimple.Domains" Version="11.0.671" />
-      <PackageReference Include="Soenneker.DNSimple.Identity" Version="11.0.671" />
-      <PackageReference Include="Soenneker.DNSimple.Registrar" Version="11.0.761" />
+      <PackageReference Include="Soenneker.DNSimple.Contacts" Version="11.0.330" />
+      <PackageReference Include="Soenneker.DNSimple.Delegation" Version="11.0.686" />
+      <PackageReference Include="Soenneker.DNSimple.Domains" Version="11.0.672" />
+      <PackageReference Include="Soenneker.DNSimple.Identity" Version="11.0.672" />
+      <PackageReference Include="Soenneker.DNSimple.Registrar" Version="11.0.762" />
     </ItemGroup>
 
 </Project>
