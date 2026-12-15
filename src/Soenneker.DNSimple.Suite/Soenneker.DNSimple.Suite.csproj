@@ -47,7 +47,7 @@
     
     <ItemGroup>
       <PackageReference Include="Soenneker.DNSimple.Contacts" Version="11.0.349" />
-      <PackageReference Include="Soenneker.DNSimple.Delegation" Version="11.0.705" />
+      <PackageReference Include="Soenneker.DNSimple.Delegation" Version="11.0.706" />
       <PackageReference Include="Soenneker.DNSimple.Domains" Version="11.0.691" />
       <PackageReference Include="Soenneker.DNSimple.Identity" Version="11.0.692" />
       <PackageReference Include="Soenneker.DNSimple.Registrar" Version="11.0.782" />
