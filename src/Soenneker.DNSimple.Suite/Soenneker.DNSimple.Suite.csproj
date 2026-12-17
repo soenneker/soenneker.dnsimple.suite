@@ -50,7 +50,7 @@
       <PackageReference Include="Soenneker.DNSimple.Delegation" Version="11.0.713" />
       <PackageReference Include="Soenneker.DNSimple.Domains" Version="11.0.698" />
       <PackageReference Include="Soenneker.DNSimple.Identity" Version="11.0.700" />
-      <PackageReference Include="Soenneker.DNSimple.Registrar" Version="11.0.788" />
+      <PackageReference Include="Soenneker.DNSimple.Registrar" Version="11.0.789" />
     </ItemGroup>
 
 </Project>
