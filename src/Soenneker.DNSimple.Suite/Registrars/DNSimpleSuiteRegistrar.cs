@@ -1,9 +1,14 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
-using Soenneker.DNSimple.Contacts.Registrars;
-using Soenneker.DNSimple.Delegation.Registrars;
-using Soenneker.DNSimple.Domains.Registrars;
-using Soenneker.DNSimple.Identity.Registrars;
-using Soenneker.DNSimple.Registrar.Registrars;
+using Microsoft.Extensions.DependencyInjection.Extensions;
+using Soenneker.DNSimple.Contacts;
+using Soenneker.DNSimple.Contacts.Abstract;
+using Soenneker.DNSimple.Domains;
+using Soenneker.DNSimple.Domains.Abstract;
+using Soenneker.DNSimple.Identity;
+using Soenneker.DNSimple.Identity.Abstract;
+using Soenneker.DNSimple.Registrar;
+using Soenneker.DNSimple.Registrar.Abstract;
+using Soenneker.DNSimple.OpenApiClientUtil.Registrars;
 
 namespace Soenneker.DNSimple.Suite.Registrars;
 
@@ -17,11 +22,12 @@ public static class DNSimpleSuiteRegistrar
     /// </summary>
     public static IServiceCollection AddDNSimpleSuiteAsSingleton(this IServiceCollection services)
     {
-        services.AddDNSimpleRegistrarUtilAsSingleton()
-                .AddDNSimpleDelegationUtilAsSingleton()
-                .AddDNSimpleDomainsUtilAsSingleton()
-                .AddDNSimpleIdentityUtilAsSingleton()
-                .AddDNSimpleContactsUtilAsSingleton();
+        services.AddDNSimpleOpenApiClientUtilAsSingleton();
+        services.TryAddSingleton<IDNSimpleRegistrarUtil, DNSimpleRegistrarUtil>();
+        services.TryAddSingleton<IDNSimpleDelegationUtil, DNSimpleDelegationUtil>();
+        services.TryAddSingleton<IDNSimpleDomainsUtil, DNSimpleDomainsUtil>();
+        services.TryAddSingleton<IDNSimpleIdentityUtil, DNSimpleIdentityUtil>();
+        services.TryAddSingleton<IDNSimpleContactsUtil, DNSimpleContactsUtil>();
 
         return services;
     }
@@ -31,11 +37,12 @@ public static class DNSimpleSuiteRegistrar
     /// </summary>
     public static IServiceCollection AddDNSimpleSuiteAsScoped(this IServiceCollection services)
     {
-        services.AddDNSimpleRegistrarUtilAsScoped()
-                .AddDNSimpleDelegationUtilAsScoped()
-                .AddDNSimpleDomainsUtilAsScoped()
-                .AddDNSimpleIdentityUtilAsScoped()
-                .AddDNSimpleContactsUtilAsScoped();
+        services.AddDNSimpleOpenApiClientUtilAsSingleton();
+        services.TryAddScoped<IDNSimpleRegistrarUtil, DNSimpleRegistrarUtil>();
+        services.TryAddScoped<IDNSimpleDelegationUtil, DNSimpleDelegationUtil>();
+        services.TryAddScoped<IDNSimpleDomainsUtil, DNSimpleDomainsUtil>();
+        services.TryAddScoped<IDNSimpleIdentityUtil, DNSimpleIdentityUtil>();
+        services.TryAddScoped<IDNSimpleContactsUtil, DNSimpleContactsUtil>();
 
         return services;
     }
